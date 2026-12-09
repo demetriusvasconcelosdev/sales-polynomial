@@ -1,0 +1,1 @@
+"""Sales polynomial analysis package."""
